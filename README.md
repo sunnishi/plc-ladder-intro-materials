@@ -23,7 +23,7 @@
 
 ## オフラインで使うには
 
-[教材一式（ZIP）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/download/v2.0.0/plc-ladder-intro-materials-v2.0.0.zip)を展開し、4ファイルを同じフォルダーに置いたまま `index.html` をブラウザで開きます。実習にはJavaScriptを使用します。[以前の自己保持の実習（v1.0.0）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/tag/v1.0.0)も引き続き利用できます。
+[教材一式（ZIP）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/download/v2.0.1/plc-ladder-intro-materials-v2.0.1.zip)を展開し、4ファイルを同じフォルダーに置いたまま `index.html` をブラウザで開きます。実習にはJavaScriptを使用します。[以前の自己保持の実習（v1.0.0）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/tag/v1.0.0)も引き続き利用できます。
 
 実習では1回を10 msとした学習用モデルを使います。実機には接続しません。実設備の安全回路の設計や安全性の判断には使用できません。
 
