@@ -21,9 +21,11 @@
 
 紙の53ページが図5-12、163ページが図16-2の本をお持ちの方は、[訂正と補足（PDF・5ページ）](https://sunnishi.github.io/plc-ladder-intro-materials/corrections.pdf)をご覧ください。電子版では図番号が目印です。第5・6章でボタンを離した直後の図を訂正し、第16章で検査結果を受け取る条件を補足しています。
 
+目次に節の一覧があり、各章の前に扉ページがある本は、2026年12月末の改訂版（紙は252ページ）です。教材では、252ページ版と223ページ版の両方のページ番号を示しています。図の番号と実習の内容は同じです。訂正と補足の対象ではありません。
+
 ## オフラインで使うには
 
-[教材一式（ZIP）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/download/v2.0.1/plc-ladder-intro-materials-v2.0.1.zip)を展開し、4ファイルを同じフォルダーに置いたまま `index.html` をブラウザで開きます。実習にはJavaScriptを使用します。[以前の自己保持の実習（v1.0.0）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/tag/v1.0.0)も引き続き利用できます。
+[教材一式（ZIP）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/download/v2.0.2/plc-ladder-intro-materials-v2.0.2.zip)を展開し、4ファイルを同じフォルダーに置いたまま `index.html` をブラウザで開きます。実習にはJavaScriptを使用します。[以前の自己保持の実習（v1.0.0）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/tag/v1.0.0)も引き続き利用できます。
 
 実習では1回を10 msとした学習用モデルを使います。実機には接続しません。実設備の安全回路の設計や安全性の判断には使用できません。
 
