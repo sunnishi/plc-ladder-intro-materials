@@ -19,11 +19,12 @@
 
 ## お手元の本で、どのページを開く？
 
-実習画面の上に、紙のページ番号を3通り載せています。電子版では、同じ行の図番号で探してください。
+実習画面の上に、紙のページ番号を4通り載せています。電子版では、同じ行の図番号で探してください。
 
 | 本の見分け方 | 実習1で開くページ |
 |---|---|
-| 巻頭に「基礎編　工場の機械と電気」がある300ページ版 | 98・103 |
+| 巻頭に「基礎編　工場の機械と電気」があり、第1章が30ページから始まる292ページ版 | 76・81 |
+| 巻頭に「基礎編　工場の機械と電気」があり、第1章が53ページから始まる300ページ版 | 98・103 |
 | 基礎編がなく、各章の前に扉ページがある252ページ版 | 54・59 |
 | 図5-11が49ページにある223ページ版 | 49・54 |
 
@@ -35,7 +36,7 @@
 
 ## オフラインで使うには
 
-[教材一式（ZIP）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/download/v2.0.3/plc-ladder-intro-materials-v2.0.3.zip)を展開し、ファイルを同じフォルダーに置いたまま `index.html` をブラウザで開きます。実習にはJavaScriptを使用します。[以前の自己保持の実習（v1.0.0）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/tag/v1.0.0)も引き続き利用できます。
+[教材一式（ZIP）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/download/v2.0.4/plc-ladder-intro-materials-v2.0.4.zip)を展開し、ファイルを同じフォルダーに置いたまま `index.html` をブラウザで開きます。実習にはJavaScriptを使用します。[以前の自己保持の実習（v1.0.0）](https://github.com/sunnishi/plc-ladder-intro-materials/releases/tag/v1.0.0)も引き続き利用できます。
 
 実習では1回を10 msとした学習用モデルを使います。実機には接続しません。実設備の安全回路の設計や安全性の判断には使用できません。
 
